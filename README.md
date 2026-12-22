@@ -1,3 +1,5 @@
+# Archived on 22nd December 2026
+
 # buildingphysicsonline.com
 
 ## Project Setup
